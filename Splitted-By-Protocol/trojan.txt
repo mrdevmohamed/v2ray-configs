@@ -1,8 +1,5 @@
-trojan://nCKwZIFgBH@gary04.1688848.xyz:37233?sni=www.bing.com&allowInsecure=1#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%E2%80%A2%20366.9ms%20%E2%80%A2%20mrdevmohamed
-trojan://nCKwZIFgBH@gary04.1688848.xyz:38663?allowInsecure=1&fp=chrome&sni=www.bing.com##%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%E2%80%A2%20434.2ms%20%E2%80%A2%20mrdevmohamed
-trojan://nCKwZIFgBH@gary04.1688848.xyz:22508?allowInsecure=1&fp=chrome&sni=www.bing.com##%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%E2%80%A2%20715.5ms%20%E2%80%A2%20mrdevmohamed
-trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=grpc&serviceName=Telegram=@AmyraxVPN&mode=gun#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20466.9ms%20%E2%80%A2%20mrdevmohamed
-trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=ws&host=94.130.237.57&path=/Telegram=@AmyraxVPN#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20549.9ms%20%E2%80%A2%20mrdevmohamed
-trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=httpupgrade&host=94.130.237.57&path=/Telegram=@AmyraxVPN#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20626.5ms%20%E2%80%A2%20mrdevmohamed
-trojan://DhRGKU0ex3QxEyLa5JUZcpvtQJvE6A_V@de10.mous-speed.site:443?type=tcp&security=tls&headerType=none&sni=de10.mous-speed.site&alpn=h2&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%201431.3ms%20%E2%80%A2%20mrdevmohamed
-trojan://nwilryafgkyvuxauc8pz@69.164.240.85:50875?security=tls&insecure=1&allowInsecure=1&type=tcp&headerType=none&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20of%20America%20%E2%80%A2%20205.7ms%20%E2%80%A2%20mrdevmohamed
+trojan://nCKwZIFgBH@gary04.1688848.xyz:38663?allowInsecure=1&fp=chrome&sni=www.bing.com##%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%E2%80%A2%20419.6ms%20%E2%80%A2%20mrdevmohamed
+trojan://nCKwZIFgBH@gary04.1688848.xyz:22508?allowInsecure=1&fp=chrome&sni=www.bing.com##%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%E2%80%A2%20519.5ms%20%E2%80%A2%20mrdevmohamed
+trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=grpc&serviceName=Telegram=@AmyraxVPN&mode=gun#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20620.8ms%20%E2%80%A2%20mrdevmohamed
+trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=httpupgrade&host=94.130.237.57&path=/Telegram=@AmyraxVPN#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20779.9ms%20%E2%80%A2%20mrdevmohamed
+trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=ws&host=94.130.237.57&path=/Telegram=@AmyraxVPN#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20817ms%20%E2%80%A2%20mrdevmohamed
