@@ -1,6 +1,3 @@
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@57.131.27.21:8388#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%E2%80%A2%20417.5ms%20%E2%80%A2%20mrdevmohamed
-vless://148917bd-0b37-42b8-98f4-aa94ca73e75a@179.255.190.88:443?security=reality&encryption=none&pbk=tp7awfnKLbhIDkdYlT7Avf-SfUwt7ncX5oyWS5wQmR0&headerType=none&fp=chrome&spx=/f7c013fcb5d01da&type=tcp&flow=xtls-rprx-vision&sni=travel.yandex.ru&sid=065861068f65e954#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%E2%80%A2%20575.9ms%20%E2%80%A2%20mrdevmohamed
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@57.131.27.21:8388#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%E2%80%A2%20627.5ms%20%E2%80%A2%20mrdevmohamed
-vless://352a250d-080b-47b5-b7db-f9f8fa31c551@130.78.30.147:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=105ky37.virtual-network.lol&type=tcp##%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%E2%80%A2%20679.7ms%20%E2%80%A2%20mrdevmohamed
-vless://352a250d-080b-47b5-b7db-f9f8fa31c551@130.78.30.147:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=105ky37.virtual-network.lol#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%E2%80%A2%20891.6ms%20%E2%80%A2%20mrdevmohamed
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@leviko-it8672.shopingggg.ir:8388#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%E2%80%A2%201635.2ms%20%E2%80%A2%20mrdevmohamed
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@57.131.27.21:8388#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%E2%80%A2%20667.4ms%20%E2%80%A2%20mrdevmohamed
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@57.131.27.21:8388#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%E2%80%A2%20891.1ms%20%E2%80%A2%20mrdevmohamed
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@leviko-it8672.shopingggg.ir:8388#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%E2%80%A2%201054.8ms%20%E2%80%A2%20mrdevmohamed
