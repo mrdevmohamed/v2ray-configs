@@ -1,5 +1,4 @@
-trojan://nCKwZIFgBH@gary04.1688848.xyz:38663?allowInsecure=1&fp=chrome&sni=www.bing.com##%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%E2%80%A2%20419.6ms%20%E2%80%A2%20mrdevmohamed
-trojan://nCKwZIFgBH@gary04.1688848.xyz:22508?allowInsecure=1&fp=chrome&sni=www.bing.com##%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%E2%80%A2%20519.5ms%20%E2%80%A2%20mrdevmohamed
-trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=grpc&serviceName=Telegram=@AmyraxVPN&mode=gun#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20620.8ms%20%E2%80%A2%20mrdevmohamed
-trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=httpupgrade&host=94.130.237.57&path=/Telegram=@AmyraxVPN#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20779.9ms%20%E2%80%A2%20mrdevmohamed
-trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=ws&host=94.130.237.57&path=/Telegram=@AmyraxVPN#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20817ms%20%E2%80%A2%20mrdevmohamed
+trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?host=ganniniang-hahaha.pages.dev&path=/&sni=ganniniang-hahaha.pages.dev&type=ws#%F0%9F%87%A8%F0%9F%87%B7%20Costa%20Rica%20%E2%80%A2%20395.1ms%20%E2%80%A2%20mrdevmohamed
+trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=grpc&serviceName=Telegram=@AmyraxVPN&mode=gun#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20378.1ms%20%E2%80%A2%20mrdevmohamed
+trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=ws&host=94.130.237.57&path=/Telegram=@AmyraxVPN#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20460.9ms%20%E2%80%A2%20mrdevmohamed
+trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=httpupgrade&host=94.130.237.57&path=/Telegram=@AmyraxVPN#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20476.9ms%20%E2%80%A2%20mrdevmohamed
