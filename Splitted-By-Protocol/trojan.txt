@@ -1,3 +1,4 @@
-trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=ws&host=94.130.237.57&path=/Telegram=@AmyraxVPN#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20614.2ms%20%E2%80%A2%20mrdevmohamed
-trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=grpc&serviceName=Telegram=@AmyraxVPN&mode=gun#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20702.3ms%20%E2%80%A2%20mrdevmohamed
-trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=httpupgrade&host=94.130.237.57&path=/Telegram=@AmyraxVPN#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20821.5ms%20%E2%80%A2%20mrdevmohamed
+trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?host=ganniniang-hahaha.pages.dev&path=/&sni=ganniniang-hahaha.pages.dev&type=ws#%F0%9F%87%A8%F0%9F%87%B7%20Costa%20Rica%20%E2%80%A2%201047.7ms%20%E2%80%A2%20mrdevmohamed
+trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=grpc&serviceName=Telegram=@AmyraxVPN&mode=gun#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20541.1ms%20%E2%80%A2%20mrdevmohamed
+trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=httpupgrade&host=94.130.237.57&path=/Telegram=@AmyraxVPN#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20658.7ms%20%E2%80%A2%20mrdevmohamed
+trojan://d9d02f3e-c877-4a1f-990e-f2418777f745@94.130.237.57:27154?security=none&type=ws&host=94.130.237.57&path=/Telegram=@AmyraxVPN#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%A2%20659.4ms%20%E2%80%A2%20mrdevmohamed
