@@ -1,3 +1,4 @@
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443/?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20698.3ms%20%E2%80%A2%20mrdevmohamed
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=vpn-tw-002.fastervpn.world#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20750ms%20%E2%80%A2%20mrdevmohamed
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=127.0.0.1#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20752ms%20%E2%80%A2%20mrdevmohamed
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443/?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20698.2ms%20%E2%80%A2%20mrdevmohamed
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=vpn-tw-002.fastervpn.world#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20741ms%20%E2%80%A2%20mrdevmohamed
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=127.0.0.1#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20744.4ms%20%E2%80%A2%20mrdevmohamed
+vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swdist.apple.com&fp=chrome&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&type=tcp&headerType=none&host=swdist.apple.com&path=/#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%202988.8ms%20%E2%80%A2%20mrdevmohamed
