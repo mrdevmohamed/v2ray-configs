@@ -1,1 +1,0 @@
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@82.117.225.12:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=kuruish.org#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20%E2%80%A2%20980.1ms%20%E2%80%A2%20mrdevmohamed

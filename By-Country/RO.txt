@@ -1,2 +1,1 @@
-vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d06d78e974491b6e&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&encryption=none#%F0%9F%87%B7%F0%9F%87%B4%20Romania%20%E2%80%A2%20715.5ms%20%E2%80%A2%20mrdevmohamed
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.61.37:8080#%F0%9F%87%B7%F0%9F%87%B4%20Romania%20%E2%80%A2%201041.7ms%20%E2%80%A2%20mrdevmohamed
+ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.61.37:8080#%F0%9F%87%B7%F0%9F%87%B4%20Romania%20%E2%80%A2%201716.9ms%20%E2%80%A2%20mrdevmohamed
