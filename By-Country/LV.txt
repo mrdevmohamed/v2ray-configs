@@ -1,2 +1,2 @@
-ss://YWVzLTI1Ni1jZmI6cnBnYk5uVTlyRERVNGFXWg@185.135.86.175:9094#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%80%A2%20568.6ms%20%E2%80%A2%20mrdevmohamed
-vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@150.241.75.79:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&security=reality&sid=6ba85179e30d4fc2&sni=latvia-1.shared-download.vip&type=tcp#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%80%A2%20600.8ms%20%E2%80%A2%20mrdevmohamed
+ss://YWVzLTI1Ni1jZmI6aGJ0dmdVejV1Tll5QjNSZg==@185.135.86.175:9036#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%80%A2%20574.8ms%20%E2%80%A2%20mrdevmohamed
+vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@150.241.75.79:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&security=reality&sid=6ba85179e30d4fc2&sni=latvia-1.shared-download.vip&type=tcp#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%E2%80%A2%20599.7ms%20%E2%80%A2%20mrdevmohamed
