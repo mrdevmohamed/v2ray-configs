@@ -1,3 +1,1 @@
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.57.211.76:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8&security=reality&sid=441f606393768ae4&sni=thumbs.larchstatic.com&type=tcp#%F0%9F%87%AE%F0%9F%87%B3%20India%20%E2%80%A2%20642.2ms%20%E2%80%A2%20mrdevmohamed
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.57.211.76:8443?flow=xtls-rprx-vision&fp=chrome&pbk=fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8&security=reality&sid=441f606393768ae4&sni=thumbs.larchstatic.com#%F0%9F%87%AE%F0%9F%87%B3%20India%20%E2%80%A2%20642.5ms%20%E2%80%A2%20mrdevmohamed
-ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#%F0%9F%87%AE%F0%9F%87%B3%20India%20%E2%80%A2%205355.2ms%20%E2%80%A2%20mrdevmohamed
+ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#%F0%9F%87%AE%F0%9F%87%B3%20India%20%E2%80%A2%203513.1ms%20%E2%80%A2%20mrdevmohamed
