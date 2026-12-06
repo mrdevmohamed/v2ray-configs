@@ -1,1 +1,1 @@
-vless://eafa9bd1-1cad-4815-9cdf-6a44b30f18d6@199.102.217.41:443/?type=tcp&encryption=none&flow=&security=tls&sni=www.microsoft.com&allowInsecure=1&fp=chrome&packetEncoding=xudp#%F0%9F%8C%90%20Unknown%20%E2%80%A2%201875.9ms%20%E2%80%A2%20mrdevmohamed
+vless://eafa9bd1-1cad-4815-9cdf-6a44b30f18d6@199.102.217.41:443/?type=tcp&encryption=none&flow=&security=tls&sni=www.microsoft.com&allowInsecure=1&fp=chrome&packetEncoding=xudp#%F0%9F%8C%90%20Unknown%20%E2%80%A2%201411.4ms%20%E2%80%A2%20mrdevmohamed
