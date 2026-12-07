@@ -1,1 +1,1 @@
-hysteria2://8b1faf91-b14b-49fb-8b48-5e836d1969ce@192.9.179.140:51000?sni=cn.cremedelamer.com&insecure=1#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20%E2%80%A2%201315.5ms%20%E2%80%A2%20mrdevmohamed
+hysteria2://8b1faf91-b14b-49fb-8b48-5e836d1969ce@192.9.179.140:51000?sni=cn.cremedelamer.com&insecure=1#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20%E2%80%A2%20914.3ms%20%E2%80%A2%20mrdevmohamed

@@ -1,2 +1,2 @@
-vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?encryption=none&security=none&type=tcp#%F0%9F%87%BB%F0%9F%87%B3%20Vietnam%20%E2%80%A2%20868.5ms%20%E2%80%A2%20mrdevmohamed
-vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?#%F0%9F%87%BB%F0%9F%87%B3%20Vietnam%20%E2%80%A2%20932.7ms%20%E2%80%A2%20mrdevmohamed
+vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?#%F0%9F%87%BB%F0%9F%87%B3%20Vietnam%20%E2%80%A2%20810.6ms%20%E2%80%A2%20mrdevmohamed
+vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?encryption=none&security=none&type=tcp#%F0%9F%87%BB%F0%9F%87%B3%20Vietnam%20%E2%80%A2%20866.2ms%20%E2%80%A2%20mrdevmohamed
