@@ -1,1 +1,2 @@
-vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?encryption=none&mode=auto&path=/&security=none&type=xhttp#%F0%9F%87%A7%F0%9F%87%BE%20Belarus%20%E2%80%A2%20978.5ms%20%E2%80%A2%20mrdevmohamed
+vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?encryption=none&mode=auto&path=/&security=none&type=xhttp#%F0%9F%87%A7%F0%9F%87%BE%20Belarus%20%E2%80%A2%20881.8ms%20%E2%80%A2%20mrdevmohamed
+vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?encryption=none&mode=auto&security=none&type=xhttp#%F0%9F%87%A7%F0%9F%87%BE%20Belarus%20%E2%80%A2%20895.8ms%20%E2%80%A2%20mrdevmohamed
