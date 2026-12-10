@@ -1,0 +1,1 @@
+vless://3fa19440-0e1f-468d-ba4b-fcc5f08d4573@tt.hysenvedio.top:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=tt.hysenvedio.top#%F0%9F%87%B2%F0%9F%87%BA%20Mauritius%20%E2%80%A2%201191.1ms%20%E2%80%A2%20mrdevmohamed
