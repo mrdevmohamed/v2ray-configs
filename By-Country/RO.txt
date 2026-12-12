@@ -1,1 +1,1 @@
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.61.37:8080#%F0%9F%87%B7%F0%9F%87%B4%20Romania%20%E2%80%A2%20824.8ms%20%E2%80%A2%20mrdevmohamed
+vless://50414e45-4c5f-5a45-5553-ccc0e8cd3a83@45.12.30.196:443?security=tls&type=ws&path=/stream/PANEL_ZEUS/ccc0e8cd3a83&host=fgzb39ezu86s.ycz7syeeu3is.workers.dev&packetEncoding=xudp&sni=fgzb39ezu86s.ycz7syeeu3is.workers.dev#%F0%9F%87%B7%F0%9F%87%B4%20Romania%20%E2%80%A2%20662.4ms%20%E2%80%A2%20mrdevmohamed
