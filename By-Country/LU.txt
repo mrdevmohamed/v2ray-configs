@@ -1,3 +1,3 @@
-trojan://UX82473651@inviting-serval.otter826.click:443?mux=1&allowInsecure=1&sni=inviting-serval.otter826.click#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%E2%80%A2%20978.2ms%20%E2%80%A2%20mrdevmohamed
-trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%E2%80%A2%201043.2ms%20%E2%80%A2%20mrdevmohamed
-trojan://UX82473651@glad-mallard.otter826.click:443?mux=1&allowInsecure=1&sni=glad-mallard.otter826.click#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%E2%80%A2%201043.6ms%20%E2%80%A2%20mrdevmohamed
+trojan://UX82473651@inviting-serval.otter826.click:443?mux=1&allowInsecure=1&sni=inviting-serval.otter826.click#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%E2%80%A2%201027.5ms%20%E2%80%A2%20mrdevmohamed
+trojan://UX82473651@glad-mallard.otter826.click:443?mux=1&allowInsecure=1&sni=glad-mallard.otter826.click#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%E2%80%A2%201033.8ms%20%E2%80%A2%20mrdevmohamed
+trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%E2%80%A2%201096.8ms%20%E2%80%A2%20mrdevmohamed

@@ -1,1 +1,0 @@
-vless://536b3bb6-5c30-4db6-9036-eda873c01767@46.202.30.193:443?path=/PRqCczzbfWhvkKK6&security=tls&encryption=none&insecure=0&host=worker3.tacemor185.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=worker3.tacemor185.workers.dev#%F0%9F%87%B2%F0%9F%87%B9%20Malta%20%E2%80%A2%20226.1ms%20%E2%80%A2%20mrdevmohamed
