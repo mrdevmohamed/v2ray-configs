@@ -1,1 +1,0 @@
-vless://2af842e7-67c2-4a83-bf5a-b15562c2432e@mediakz-1cdn.cdcult.ru:443?security=reality&encryption=none&pbk=7CXK1PD8zAqU4jAD2hn4CyaLWQOutA76_WR3tdwQQno&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mediakz-1cdn.cdcult.ru#%F0%9F%87%B0%F0%9F%87%BF%20Kazakhstan%20%E2%80%A2%204416.1ms%20%E2%80%A2%20mrdevmohamed

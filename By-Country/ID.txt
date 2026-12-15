@@ -1,1 +1,1 @@
-vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@31.59.169.173:443?encryption=none&security=reality&sni=31-59-169-173.sslip.io&fp=chrome&pbk=QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8&sid=f3893dce87b95694&type=grpc&serviceName=grpc&mode=gun#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%E2%80%A2%20947.9ms%20%E2%80%A2%20mrdevmohamed
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat&insecure=0#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%E2%80%A2%201092.5ms%20%E2%80%A2%20mrdevmohamed
