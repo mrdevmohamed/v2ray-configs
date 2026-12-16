@@ -1,1 +1,0 @@
-trojan://7791bb300c8e7840b29e95b062148425@154.23.160.126:8444?security=tls&sni=154.23.160.126&allowInsecure=1#%F0%9F%87%B2%F0%9F%87%BA%20Mauritius%20%E2%80%A2%206657.4ms%20%E2%80%A2%20mrdevmohamed
