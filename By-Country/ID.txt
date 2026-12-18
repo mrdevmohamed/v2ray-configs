@@ -1,2 +1,2 @@
-hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat&insecure=0#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%E2%80%A2%20988ms%20%E2%80%A2%20mrdevmohamed
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat&insecure=0#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%E2%80%A2%201020.5ms%20%E2%80%A2%20mrdevmohamed
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat&insecure=0#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%E2%80%A2%20654.1ms%20%E2%80%A2%20mrdevmohamed
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat&insecure=0#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%E2%80%A2%20856.5ms%20%E2%80%A2%20mrdevmohamed
