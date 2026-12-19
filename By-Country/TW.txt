@@ -1,4 +1,4 @@
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=vpn-tw-002.fastervpn.world#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20853.6ms%20%E2%80%A2%20mrdevmohamed
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443/?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20887ms%20%E2%80%A2%20mrdevmohamed
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=127.0.0.1#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20898.1ms%20%E2%80%A2%20mrdevmohamed
-trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@1.165.9.27:443?security=tls&sni=zephyr-tw2.bpca2026.top&type=ws&host=zephyr-tw2.bpca2026.top&path=/images#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%201068.5ms%20%E2%80%A2%20mrdevmohamed
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443/?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20828.6ms%20%E2%80%A2%20mrdevmohamed
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=vpn-tw-002.fastervpn.world#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20861.7ms%20%E2%80%A2%20mrdevmohamed
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=127.0.0.1#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20873ms%20%E2%80%A2%20mrdevmohamed
+trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@1.165.9.27:443?security=tls&sni=zephyr-tw2.bpca2026.top&type=ws&host=zephyr-tw2.bpca2026.top&path=/images#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%204683.7ms%20%E2%80%A2%20mrdevmohamed
