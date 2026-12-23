@@ -1,2 +1,1 @@
-vless://ddba5bcc-f901-4188-bdb1-a1e725463763@31.58.191.140:8443?security=reality&pbk=X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc&sid=75add29ad308a69f&fp=chrome&sni=aws.amazon.com&type=tcp&headerType=none&host=aws.amazon.com&path=/#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%E2%80%A2%20949.2ms%20%E2%80%A2%20mrdevmohamed
-hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%E2%80%A2%201514.1ms%20%E2%80%A2%20mrdevmohamed
+hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%E2%80%A2%201824ms%20%E2%80%A2%20mrdevmohamed
