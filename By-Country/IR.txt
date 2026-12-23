@@ -1,1 +1,0 @@
-vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=uk.safebridge.ir&fp=chrome&type=ws&allowInsecure=0&sni=uk.safebridge.ir#%F0%9F%87%AE%F0%9F%87%B7%20Iran%20%28Islamic%20Republic%20of%29%20%E2%80%A2%204738.4ms%20%E2%80%A2%20mrdevmohamed
