@@ -1,0 +1,1 @@
+vless://ca4edf7b-ae98-46c3-8e80-43aa87e10481@150.251.142.38:8443?security=reality&encryption=none&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=ligastavok.ru&sid=f28145401b4f633a#%F0%9F%87%A7%F0%9F%87%BB%20Bouvet%20Island%20%E2%80%A2%20755ms%20%E2%80%A2%20mrdevmohamed
