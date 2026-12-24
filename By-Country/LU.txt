@@ -1,3 +1,3 @@
-trojan://UX82473651@87.121.33.206:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=inviting-serval.otter826.click#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%E2%80%A2%20746.4ms%20%E2%80%A2%20mrdevmohamed
-trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&type=tcp#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%E2%80%A2%20764.9ms%20%E2%80%A2%20mrdevmohamed
-trojan://UX82473651@glad-mallard.otter826.click:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=glad-mallard.otter826.click#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%E2%80%A2%20874.5ms%20%E2%80%A2%20mrdevmohamed
+trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&type=tcp#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%E2%80%A2%20907.2ms%20%E2%80%A2%20mrdevmohamed
+trojan://UX82473651@87.121.33.206:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=inviting-serval.otter826.click#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%E2%80%A2%20909.8ms%20%E2%80%A2%20mrdevmohamed
+trojan://UX82473651@glad-mallard.otter826.click:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=glad-mallard.otter826.click#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%E2%80%A2%20947.5ms%20%E2%80%A2%20mrdevmohamed
