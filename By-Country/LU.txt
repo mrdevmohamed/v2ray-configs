@@ -1,1 +1,2 @@
-trojan://UX82473651@glad-mallard.otter826.click:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=glad-mallard.otter826.click#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%E2%80%A2%20807ms%20%E2%80%A2%20mrdevmohamed
+trojan://UX82473651@glad-mallard.otter826.click:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=glad-mallard.otter826.click#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%E2%80%A2%20925.8ms%20%E2%80%A2%20mrdevmohamed
+trojan://UX82473651@glad-mallard.otter826.click:443?type=tcp&security=tls&headerType=none&sni=glad-mallard.otter826.click&insecure=1&allowInsecure=1#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%E2%80%A2%20965.5ms%20%E2%80%A2%20mrdevmohamed
