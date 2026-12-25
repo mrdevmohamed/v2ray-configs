@@ -1,0 +1,1 @@
+vless://19e85cce-23f3-4a4b-b28d-56104bf245a3@185.253.116.84:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=QpLsU91Oy3VtG-S7wJwUueTD_M0198Ez8tnZl7lnAH4&security=reality&sid=22c4396bd4bc&sni=www.cloudflare.com&type=tcp#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%E2%80%A2%20489.6ms%20%E2%80%A2%20mrdevmohamed
