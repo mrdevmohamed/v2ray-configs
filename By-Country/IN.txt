@@ -1,0 +1,1 @@
+vless://0fcaa241-ef61-41a2-89b8-55e8e668ead8@217.217.250.170:443?security=reality&flow=xtls-rprx-vision&pbk=wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro&sid=79ce32eef8138ae8&fp=chrome&packet-encoding=xudp&sni=www.ubuntu.com&type=tcp&headerType=none&host=www.ubuntu.com&path=/#%F0%9F%87%AE%F0%9F%87%B3%20India%20%E2%80%A2%205009.5ms%20%E2%80%A2%20mrdevmohamed
