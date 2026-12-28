@@ -1,2 +1,0 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@89.47.201.125:6464#%F0%9F%87%AE%F0%9F%87%B7%20Iran%20%28Islamic%20Republic%20of%29%20%E2%80%A2%20815.4ms%20%E2%80%A2%20mrdevmohamed
-vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@5.61.28.51:443?encryption=none&type=raw&security=tls&sni=v5p.sabermusic.ir&fp=chrome&headertype=none#%F0%9F%87%AE%F0%9F%87%B7%20Iran%20%28Islamic%20Republic%20of%29%20%E2%80%A2%201076.2ms%20%E2%80%A2%20mrdevmohamed
