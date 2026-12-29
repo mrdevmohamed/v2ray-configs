@@ -1,3 +1,2 @@
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.61.37:8080#%F0%9F%87%B7%F0%9F%87%B4%20Romania%20%E2%80%A2%20773.1ms%20%E2%80%A2%20mrdevmohamed
-vless://e9c74198-8649-48c3-af41-6b9463d2f8c9@85.90.196.146:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI&security=reality&sid=01312a10bde874ca&sni=www.ubuntu.com&type=tcp#%F0%9F%87%B7%F0%9F%87%B4%20Romania%20%E2%80%A2%201341.4ms%20%E2%80%A2%20mrdevmohamed
-vless://e9c74198-8649-48c3-af41-6b9463d2f8c9@85.90.196.146:443?security=reality&encryption=none&pbk=x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=01312a10bde874ca#%F0%9F%87%B7%F0%9F%87%B4%20Romania%20%E2%80%A2%201347.6ms%20%E2%80%A2%20mrdevmohamed
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.102.30.34:19999?udp=1#%F0%9F%87%B7%F0%9F%87%B4%20Romania%20%E2%80%A2%20511.8ms%20%E2%80%A2%20mrdevmohamed
+ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@146.70.46.214:8080#%F0%9F%87%B7%F0%9F%87%B4%20Romania%20%E2%80%A2%20771.5ms%20%E2%80%A2%20mrdevmohamed
