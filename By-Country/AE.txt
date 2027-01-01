@@ -1,1 +1,0 @@
-vless://7e78dd2f-80df-4454-9d3e-5818da31d9ad@37.1.205.252:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=MgWLj5vkaCJYdmKXeI-tIO0zHNnsNkfT2vrS7yDdxms&security=reality&sid=a21bbb7f47b9b7e6&sni=www.ubuntu.com&type=tcp#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%E2%80%A2%20598.3ms%20%E2%80%A2%20mrdevmohamed
