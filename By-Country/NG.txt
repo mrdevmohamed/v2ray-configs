@@ -1,1 +1,1 @@
-hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?security=tls&insecure=0&sni=la.freeguard.org#%F0%9F%87%B3%F0%9F%87%AC%20Nigeria%20%E2%80%A2%201389.5ms%20%E2%80%A2%20mrdevmohamed
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?security=tls&insecure=0&sni=la.freeguard.org#%F0%9F%87%B3%F0%9F%87%AC%20Nigeria%20%E2%80%A2%201458.4ms%20%E2%80%A2%20mrdevmohamed
