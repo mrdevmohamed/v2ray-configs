@@ -1,7 +1,4 @@
-trojan://UX82473651@45.135.228.80:443?security=tls&fp=chrome&sni=faithful-lemming.otter826.click#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%E2%80%A2%20701.8ms%20%E2%80%A2%20mrdevmohamed
-trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20of%20America%20%E2%80%A2%20155.2ms%20%E2%80%A2%20mrdevmohamed
-trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?allowInsecure=0&sni=be1.vpnjantit.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20of%20America%20%E2%80%A2%20688.5ms%20%E2%80%A2%20mrdevmohamed
-trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20of%20America%20%E2%80%A2%20719.5ms%20%E2%80%A2%20mrdevmohamed
-trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20of%20America%20%E2%80%A2%20785.2ms%20%E2%80%A2%20mrdevmohamed
-trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20of%20America%20%E2%80%A2%20807ms%20%E2%80%A2%20mrdevmohamed
-trojan://dc59711e-f5c9-4c4f-a5e7-502a0c785561@216.167.38.175:443?security=tls&sni=216-167-38-175.sslip.io#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20of%20America%20%E2%80%A2%201451.1ms%20%E2%80%A2%20mrdevmohamed
+trojan://UX82473651@45.135.228.80:443?security=tls&fp=chrome&sni=faithful-lemming.otter826.click#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%E2%80%A2%20953.5ms%20%E2%80%A2%20mrdevmohamed
+trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20of%20America%20%E2%80%A2%20605.4ms%20%E2%80%A2%20mrdevmohamed
+trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?allowInsecure=0&sni=be1.vpnjantit.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20of%20America%20%E2%80%A2%20659.7ms%20%E2%80%A2%20mrdevmohamed
+trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20of%20America%20%E2%80%A2%20672.3ms%20%E2%80%A2%20mrdevmohamed
