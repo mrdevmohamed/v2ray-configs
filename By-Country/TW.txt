@@ -1,3 +1,3 @@
-vless://e99235e6-0ee7-4594-a773-f81babf69c23@151.242.189.2:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=vps.gwaa.cc&allowInsecure=1&packetEncoding=xudp#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20684.6ms%20%E2%80%A2%20mrdevmohamed
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=vpn-tw-002.fastervpn.world#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20740ms%20%E2%80%A2%20mrdevmohamed
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=127.0.0.1#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20790.4ms%20%E2%80%A2%20mrdevmohamed
+vless://e99235e6-0ee7-4594-a773-f81babf69c23@151.242.189.2:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=vps.gwaa.cc&allowInsecure=1&packetEncoding=xudp#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20541.6ms%20%E2%80%A2%20mrdevmohamed
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=127.0.0.1#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20794.9ms%20%E2%80%A2%20mrdevmohamed
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=vpn-tw-002.fastervpn.world#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%E2%80%A2%20843.6ms%20%E2%80%A2%20mrdevmohamed
